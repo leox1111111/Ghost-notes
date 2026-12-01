@@ -48,8 +48,8 @@ jobs:
       - name: Publikacja do pobrania
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: Ghost Notes 1.0.${{ github.run_number }}
+          tag_name: v1.1.${{ github.run_number }}
+          name: Ghost Notes 1.1.${{ github.run_number }}
           body: Pobierz GhostNotes.apk i zainstaluj na telefonie.
           files: GhostNotes.apk
           make_latest: true
